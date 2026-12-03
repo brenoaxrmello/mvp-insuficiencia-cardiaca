@@ -35,9 +35,12 @@ Os dados são lidos direto deste repositório pela URL raw, sem login nem creden
    - **D4:** one-hot e padronização em um pipeline ajustado só no treino
 6. Verificações antes e depois, conclusões e checklist
 
+## Principais achados
+[[BRENO: escrever 3 a 4 frases curtas com os achados de H1, H2 e H3, iguais aos da conclusão do notebook]]
+
 ## Fonte dos dados
 fedesoriano (2021). *Heart Failure Prediction Dataset*. Kaggle. https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction. Licença: Open Database (ODbL), conteúdo © autores originais. A base combina cinco estudos do UCI Machine Learning Repository (Cleveland, Hungarian, Switzerland, Long Beach VA e Statlog).
 
 ## Links
-- Google Colab: [[BRENO: link do Colab]]
+- Google Colab: https://colab.research.google.com/github/brenoaxrmello/mvp-insuficiencia-cardiaca/blob/main/MVP_Insuficiencia_Cardiaca.ipynb
 - Autor: [[BRENO: nome]]
